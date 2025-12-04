@@ -1,0 +1,12 @@
+body{
+    background-color: aqua;
+    justify-content: center;
+}
+h1{
+    text-shadow: 5px;
+    transition: all;
+    color: orange;
+}
+p{
+    text-decoration: solid;
+}

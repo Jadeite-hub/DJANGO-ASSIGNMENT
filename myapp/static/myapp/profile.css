@@ -1,0 +1,13 @@
+body{
+    background-color: bisque;
+    color: greenyellow;
+    justify-content: center;
+    text-decoration: wavy;
+}
+h1{
+    color: blue;
+    text-align: center;
+}
+p{
+    color: palevioletred;
+}
